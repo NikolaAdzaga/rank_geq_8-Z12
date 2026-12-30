@@ -1,7 +1,7 @@
 SetMemoryLimit(40 * 1024^3);
 // Fisher's elliptic curve E over Q with torsion Z/12 has rank >= 8 and torsion Z/12 over K = Q(sqrt(d)).
 // Self-contained check: the curve, the field, eight points of E(K), and a proof that they are independent.
-// Run: magma -b rank_geq_8_Z12.m
+// Run: nohup magma -s rank_geq_8_Z12.m > rank_geq_8_Z12.log &
 
 a := [1, 0, 0, -4422329901784763147754792226039053294186858800, 98943710602886706347390586357680210847183616798063680624530387016000];
 // d = -(product of these 21 primes), a negative squarefree integer with 250 digits
