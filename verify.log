@@ -1,0 +1,20 @@
+  ***   Warning: new maximum stack size = 4000002048 (3814.699 Mbytes).
+V1 the model: discriminant of f_z, D and its orbit, change of variables, roots e_i: OK
+V2 points P1, P2, P3' on the twist by d(s); factorization of d(s): OK
+V3 gamma permutes the roots; gamma^-1; f(gamma(x)) and f(gamma^-1(x)): OK
+V4 Q1, Q2 and the points P3, P4 on the twist by d(s): OK
+V5 points o, a; conic parametrization; C and B smooth, branch points off the orbit: OK
+V6 Weierstrass model of (B_T, o); k a(t0) != o for k <= 12 and admissible t0: OK
+V7 S1 and D1; four independent points on the twist by D1(T) at T = 2: OK
+V8 order 12 on E'_tau; E'_tau/<6P> isomorphic to E_t0(tau) over Q(tau): OK
+V9 Fisher's curve: model, torsion, t0 = 544765/509387, rank >= 4 (l = 5; p = 47, 61, 101, 103): OK
+V10 d0: 21 proven primes, 250 digits, D1(t0)/d0 a square; s1 = S1(t0): OK
+V11 four points on the twist by d0: rank >= 4 (l = 3; p = 53, 71, 83, 89, and l = 5): OK
+V12 Q(E[2]) = Q(sqrt 2947271015); gcd of #E(F_p), p <= 3000 split in K, is 12: OK
+V13 the five curves of the table: torsion, rank >= 6 over Q (l = 5), d, rank >= 4 on the twist (l = 3, 5), torsion over K: OK
+V14 root numbers: -1 for the twist of Fisher's curve; last column of the table: OK
+CHECK Z3xZ6: PASS
+V15 curve with torsion Z/3 x Z/6 over Q(sqrt -3): torsion, rank >= 3 over Q and >= 3 on the twist by -3 (l = 5): OK
+V16 concluding remarks: d(s) = (140/221)^2 at t0 = 27/11, s = 22/17; d(s1) < 0; D1 is not a square in Q_3: OK
+control: detected (R4 replaced by R1+R2: rank 3; 47 replaced by 43 in d0: not the squarefree part)
+ALL 16 CHECKS OK, control detected; PARI/GP 2.17.3; time 204 ms
